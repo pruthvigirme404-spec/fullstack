@@ -1,6 +1,6 @@
 //Data types
 /**
- * 1.primitive - number,boolean,symbol,undefined,Null,BigInt
+ * 1.primitive - number,boolean,symbol,undefined,Null,BigInt (immutable)
  * 2.non-primitive - object,function,array
  */
 
@@ -176,6 +176,67 @@
 //              ^
 
 // TypeError: Cannot mix BigInt and other types, use explicit conversions
+
+//code11:- NON-Primitive Datatype (muttable)
+//1:object
+
+// let student1 ={
+//     name:"PG",
+//     id:10,
+//     salary:10000000
+// }
+
+// console.log(student1);
+// console.log(typeof student1);
+
+// let student2 = student1;
+// student2.name="pruthvi"
+// console.log(student1);
+// console.log(student2);
+
+// output:-
+// { name: 'PG', id: 10, salary: 10000000 }
+// object
+// { name: 'pruthvi', id: 10, salary: 10000000 }
+// { name: 'pruthvi', id: 10, salary: 10000000 }
+
+//code 12
+
+// let player1={
+//     name:"MSD",
+//     jerNo:7
+// }
+
+// let player2 = player1
+
+// let player3={
+//     name:"MSD",
+//     jerNo:7
+
+// }
+
+// console.log(player1);
+// console.log(player2);
+// console.log(player3);
+
+// console.log(player1 == player2);
+// console.log(player1 == player3);
+// console.log(player2 == player3);
+
+// output:-
+// { name: 'MSD', jerNo: 7 }
+// { name: 'MSD', jerNo: 7 }
+// { name: 'MSD', jerNo: 7 }
+// true
+// false
+// false
+
+
+
+
+
+
+
 
 
 

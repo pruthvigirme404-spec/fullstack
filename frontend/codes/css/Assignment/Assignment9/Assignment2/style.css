@@ -1,0 +1,102 @@
+
+ .main{
+            display: flex;
+            flex-direction: column;
+            border-radius: 12px;        
+            overflow: hidden;
+            padding: 49px;
+            background-color: #FFF7ED;
+        }
+
+        .img{
+            width: 300px;
+            height: 200px;
+        }
+
+        .block{
+            background-color: #FFF7ED;
+            display: flex;
+            padding: 55px;
+            gap: 20px;
+        
+        }
+
+        .block1{
+            background-color:white;
+            width: 300px;
+            height: 400px;
+            overflow: hidden;
+            padding:5px;
+            line-height: 1.1;
+            
+        }
+
+        h2, p, h4 {
+            margin: 1;          /* ब्राउझरची जास्तीची जागा पूर्णपणे काढून टाकते */
+            padding: 1;
+            }
+
+        p{
+            color: gray;
+        }
+
+        .t1{
+            font-size: 20px;
+        }
+        .button{
+            
+            background-color:#EA580C ;
+            width: 65px;
+            height:30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            margin-left: auto;
+            transform: translateY(-45px);
+            border-radius: 9px;
+            
+            
+           
+        }
+        .title{
+
+            margin-left: 50px;
+        }
+
+        .menu{
+             width: 105px;
+            height:30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            margin-left: auto;
+            transform: translateY(-68px);
+           
+            border-radius: 9px;
+        }
+
+        .header-row {
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;            
+        width: 90%;     
+        margin: 0 auto;   
+        }
+        .view-all-btn{
+            background-color: transparent; 
+            color: #f25c05;                
+            border: 2px solid #f25c05;    
+            
+            padding: 10px 20px;            
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 8px;           
+            cursor: pointer;               
+            transition: 0.3s; 
+         }
+
+
+
+

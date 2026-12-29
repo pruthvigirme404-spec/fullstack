@@ -1,0 +1,37 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+.home{
+    height: 160px;
+}
+
+h1{
+    text-align: center;
+    color: yellow;
+}
+
+h2{
+    color: orange;
+}
+
+.card{
+
+    background-color: #2B2C2F;
+    width: 600px;
+    height: 480px;
+    border-radius: 13px;
+}
+
+.p1{
+    background-color:#181819 ;
+}
+
+.p2{
+    color: green;
+    text-align: center;
+    background-color: black
+    
+    
+}

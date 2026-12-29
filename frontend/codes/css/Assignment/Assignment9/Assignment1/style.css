@@ -1,0 +1,85 @@
+
+
+
+body{
+    background-color: #1e1e1e; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+}
+
+.cristmas{
+ position: relative;
+  height: 100vh;          
+  width: auto;            
+  aspect-ratio: 650 / 530; 
+  background-color:black;
+}
+.gift{
+ position: absolute;
+  height: auto;
+  display: block;
+}
+.tree{
+   width: 56%;
+  top: 9.5%; 
+  left: 22%;
+  z-index: 1;
+}
+
+.gift1{
+     width: 11%;
+  bottom: 0%;
+  left: 9%;
+  z-index: 3;
+}
+.gift3{
+      width: 12%;
+  bottom: 4%;
+  left: 21%;
+  z-index: 2;
+}
+.gift2{
+    width: 13%;
+  bottom: 1%;
+  left: 67%;
+  z-index: 2;
+}
+.ribon{
+     width: 13.5%;
+  bottom: 10%;
+  left: 82.5%;
+  z-index: 2;
+}
+
+.frame {
+  position: absolute;
+  background: transparent;
+  pointer-events: none; 
+  z-index: 10;
+}
+.frame-red {
+  width: 59%;
+  height: 83%;
+  top: 11.5%;
+  left: 20.5%;
+}
+
+.frame-pink {
+  width: 15.5%;
+  height: 22%;
+  top: 70%;
+  left: 81.5%;
+}
+
+.star {
+  width: 6.5%;
+  top: 13%;
+  left: 49%; 
+  transform: translateX(-44%);
+  z-index: 10;
+}

@@ -1,0 +1,52 @@
+h1{
+    text-align: center;
+    color: blue;
+}
+
+.p1{
+    text-align: center;
+}
+
+.header1{
+    text-align: center;
+    text-decoration: underline;
+    color: green;
+}
+
+#destination{
+    background-color: aqua;
+    width: 600px;
+    height: 250px;
+    border-radius: 13px;
+}
+
+.tip::before{
+    content: Tip;
+}
+
+h2{
+    color: green;
+} 
+
+.centere{
+    text-align: center;
+    color: rgb(112, 1, 1);
+}
+
+a{
+    text-decoration: none;
+}
+
+h3{
+    color: green;
+}
+
+li{
+    color: red;
+}
+
+#sec p::before{
+    content:"Tip:";
+    color:green;
+    font-weight:bold;
+}

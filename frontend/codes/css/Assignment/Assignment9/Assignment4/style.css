@@ -1,0 +1,54 @@
+.main{
+  display: flex;
+  background-color: #EFF6FF;
+  gap: 15px;
+   width: 100vw;
+    height: 100vh;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.leftContainer{
+  padding: 500px 10px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  width: 1000px;
+  border:2px black solid;
+
+}
+
+.header{
+  margin-top: 5px;
+  font-size: 82px;
+}
+
+.d1{
+  background-color: #DBEAFE;
+  border: 2px solid;
+  border-radius: 15px;
+  width: 200px;
+}
+.d2{
+  margin-top: 20px;
+  background-color: #0052FF;
+  border: 2px solid;
+  border-radius: 15px;
+   width: 200px;
+   color: azure;
+}
+.p1{
+  color: gray;
+}
+.img1{
+
+
+}
+
+.travel-card{
+  display: grid;
+  justify-content: center;
+  
+}

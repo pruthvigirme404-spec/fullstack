@@ -111,11 +111,72 @@
 
 //code 6:- symbol
 
-var student1={
-    name: pruthvi,
-    id: 10,
-    marks: 99
-};
+// var student1={
+//     name: "pruthvi",
+//     id: 10,
+//     marks: 99
+// };
+
+// console.log(student1);
+
+// output:-
+// { name: 'pruthvi', id: 10, marks: 99 }
+
+// code 7:-
+
+// let str1 = Symbol("kanha");
+// let str2 = Symbol("kanha");
+
+// let student1 ={
+//     [str1]:"kale",
+//     [str2]:"krushna",   
+// }
+
+// console.log(student1);
+
+// output:-
+// { Symbol(kanha): 'kale', Symbol(kanha): 'krushna' }
+
+//code 8:-
+
+// let x = "kanha"
+// let y = "kanha"
+
+// let student1 ={
+//     [x]:"king",
+//     [y]:"queen"
+// }
+// console.log(student1);
+
+
+// output:-
+// { kanha: 'queen' }
+
+//jar donhi key same astil tar to first wali key ignore karto ani fkt second wali key thevto
+
+//code 9 : BigInt
+
+// let x = 1n;
+// console.log(x);
+// console.log(typeof x);
+
+// output:-
+// 1n
+// bigint
+
+//code 10
+
+// let x = 11n;
+// let y = 10;
+
+// console.log(x+y);
+
+// output:-
+// onsole.log(x+y);
+//              ^
+
+// TypeError: Cannot mix BigInt and other types, use explicit conversions
+
 
 
 
